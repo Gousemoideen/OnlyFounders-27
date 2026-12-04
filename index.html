@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Only Founders · Edition 2 — 36-Hour National Business Hackathon | VIT Chennai</title>
+  <meta name="description"
+    content="Only Founders Edition 2 is a national-level business hackathon by Microsoft Innovations Club (MIC) and YUVA at VIT Chennai. Qualify across 25+ campuses for the 36-hour Grand Finale.">
+  <meta name="theme-color" content="#780115">
+
+  <!-- Fonts: Great Vibes (Script), Bricolage Grotesque (Editorial Display), Plus Jakarta Sans (Display & UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Great+Vibes&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="preload" as="image" href="hero-images/v5-bg-clean.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=100">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Persistent Fixed Header (Minimal Centered Pill) -->
+  <header class="site-header" id="site-header" data-theme="hero">
+    <div class="header-inner">
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+          aria-controls="site-menu" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#home" aria-current="true">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#tracks">Tracks</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#sponsors">Sponsors</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== SECTION 1: HOME (HERO) ==================== -->
+    <section id="home" class="section hero-section" tabindex="-1" data-theme="burgundy">
+      <div class="hero-frame">
+        <!-- Main Framed Artwork -->
+        <div class="hero-stage">
+          <img id="hero-bg-img" src="hero-images/v5-bg-clean.jpg" alt="" class="hero-bg-img" fetchpriority="high"
+            decoding="async">
+
+          <!-- Giant Wordmark Layered Behind the Subject & In Front of the Mountains -->
+          <div class="hero-center-wordmark" aria-hidden="true">ONLY FOUNDERS</div>
+
+          <!-- Foreground Subject Cutout (Sits In Front of the Wordmark) -->
+          <img src="hero-images/v5-subject-cutout.png" alt="" class="hero-subject-fg" fetchpriority="high" decoding="async">
+
+          <div class="hero-scrim" aria-hidden="true"></div>
+
+          <!-- Top-Left Cutout Notch (Logo) -->
+          <div class="hero-notch hero-notch-tl">
+            <a class="notch-brand" href="#home" aria-label="Only Founders Home">
+              <img class="brand-logo-img" src="assets/logos/onlyfounders-logo.png" alt="Only Founders">
+            </a>
+          </div>
+
+          <!-- Top-Right Cutout Notch (Register CTA) -->
+          <div class="hero-notch hero-notch-tr">
+            <button type="button" class="notch-cta" command="show-modal" commandfor="register-dialog"
+              data-open-dialog="register-dialog">
+              Register now
+            </button>
+          </div>
+
+          <!-- Main Content Inside Frame -->
+          <div class="hero-stage-content">
+            <div class="hero-left-col">
+              <h1 class="hero-title">
+                36 Hours.<br>
+                One Remains.
+              </h1>
+              <div class="hero-cta-row">
+                <a href="https://unstop.com/" target="_blank" rel="noopener noreferrer"
+                  class="hero-pill-cta hero-pill-cta-merged">
+                  <span>Register now</span>
+                  <span class="hero-pill-arrow" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-right-col">
+              <div class="hero-date-block">
+                <strong>First Week of Feb 2027</strong>
+                <span>VIT Chennai · 36-Hour Grand Finale</span>
+              </div>
+              <p class="hero-blurb">
+                A national-level business hackathon by MIC &amp; YUVA. Compete in campus rounds across 25+ colleges,
+                then build, market, and pitch at the 36-hour Grand Finale.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bottom-Left Text Directly on Image -->
+          <div class="hero-bottom-strip">
+            <span>Office of Student Welfare • <strong>Microsoft Innovations Club</strong> • <strong>YUVA</strong> • VIT Chennai</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: ABOUT ==================== -->
+    <section id="about" class="section about-section" tabindex="-1" data-theme="burgundy">
+      <div class="about-upper">
+        <svg class="about-snake-svg" viewBox="0 0 1440 780" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="snake-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F7B638" stop-opacity="0.25" />
+              <stop offset="45%" stop-color="#FFD470" stop-opacity="0.5" />
+              <stop offset="100%" stop-color="#F7B638" stop-opacity="0.3" />
+            </linearGradient>
+          </defs>
+          <path
+            id="about-snake-path"
+            d="M -40 160 C 180 180, 380 540, 590 520 C 790 500, 840 220, 670 210 C 500 200, 440 500, 700 520 C 920 535, 1120 695, 1480 695"
+            fill="none"
+            stroke="url(#snake-grad)"
+            stroke-width="34"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <div class="container about-grid">
+          <div class="about-copy">
+            <h2 class="about-title">
+              The Ultimate<br>
+              Founder<br>
+              Experience
+            </h2>
+            <p class="about-desc">
+              Forget slide decks. From 25+ campuses across India, top teams converge at VIT Chennai for 36 non-stop
+              hours—building digital-first products, testing real user reach, and pitching to VCs.
+            </p>
+          </div>
+
+          <div class="about-24-wrap" aria-label="36 hours">
+            <span class="giant-24" aria-hidden="true">36</span>
+            <span class="giant-hrs" aria-hidden="true">hrs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-lower">
+        <div class="container pillars-grid">
+          <article class="pillar-card">
+            <h3>LaunchPad</h3>
+            <p>Build a working product and test its reach with real digital marketing.</p>
+          </article>
+          <article class="pillar-card">
+            <h3>Funding Arena</h3>
+            <p>Teams pitch to each other and invest dummy capital on a live leaderboard.</p>
+          </article>
+          <article class="pillar-card">
+            <h3>Grand Pitch</h3>
+            <p>The best teams pitch to entrepreneurs, VCs, and industry leaders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: TRACKS (4-CARD PHOTO GRID) ==================== -->
+    <section id="tracks" class="section tracks-showcase" tabindex="-1" data-theme="burgundy">
+      <div class="container tracks-showcase-inner">
+        <header class="tracks-showcase-head">
+          <div>
+            <p class="tss-eyebrow">Edition 2 · 2027</p>
+            <h2 class="tss-h">Pick your arena for disruption</h2>
+          </div>
+          <p class="collab-sub">Four high-growth startup arenas. 36 hours to build, validate with real users, and pitch.</p>
+        </header>
+
+        <div class="tracks-grid-4" id="tracks-deck">
+          <!-- Card 01: Digital Payments -->
+          <article class="track-photo-card">
+            <img class="track-photo-bg" src="hero-images/v2-red-orange-vortex.jpg" alt="Digital Payments & FinTech track" loading="lazy" decoding="async" />
+            <div class="track-photo-scrim" aria-hidden="true"></div>
+            <div class="track-photo-top">
+              <span class="track-photo-pill">FinTech &amp; Rails</span>
+              <span class="track-photo-num" aria-hidden="true">01</span>
+            </div>
+            <div class="track-photo-body">
+              <h3 class="track-photo-title">Digital Payments</h3>
+              <p class="track-photo-desc">Reimagine UPI micro-payments, cross-border settlement, fraud shields, and embedded merchant checkout.</p>
+            </div>
+          </article>
+
+          <!-- Card 02: AI & Automation -->
+          <article class="track-photo-card">
+            <img class="track-photo-bg" src="hero-images/v3-red-orange-mountains-river.jpg" alt="AI & Automation track" loading="lazy" decoding="async" />
+            <div class="track-photo-scrim" aria-hidden="true"></div>
+            <div class="track-photo-top">
+              <span class="track-photo-pill">Agents &amp; Systems</span>
+              <span class="track-photo-num" aria-hidden="true">02</span>
+            </div>
+            <div class="track-photo-body">
+              <h3 class="track-photo-title">AI &amp; Automation</h3>
+              <p class="track-photo-desc">Ship autonomous agents, workflow copilots, predictive ops, and voice or vision tooling for scale.</p>
+            </div>
+          </article>
+
+          <!-- Card 03: Digital Media -->
+          <article class="track-photo-card">
+            <img class="track-photo-bg" src="hero-images/v9-right-sunrise-warm-peaks.jpg" alt="Digital Media & Creator Tech track" loading="lazy" decoding="async" />
+            <div class="track-photo-scrim" aria-hidden="true"></div>
+            <div class="track-photo-top">
+              <span class="track-photo-pill">Creator Economy</span>
+              <span class="track-photo-num" aria-hidden="true">03</span>
+            </div>
+            <div class="track-photo-body">
+              <h3 class="track-photo-title">Digital Media</h3>
+              <p class="track-photo-desc">Build creator monetization engines, interactive storytelling, generative media, and community platforms.</p>
+            </div>
+          </article>
+
+          <!-- Card 04: Growth & SaaS -->
+          <article class="track-photo-card">
+            <img class="track-photo-bg" src="hero-images/v10-right-sunrise-radiant.jpg" alt="Growth & SaaS track" loading="lazy" decoding="async" />
+            <div class="track-photo-scrim" aria-hidden="true"></div>
+            <div class="track-photo-top">
+              <span class="track-photo-pill">Startup &amp; SaaS</span>
+              <span class="track-photo-num" aria-hidden="true">04</span>
+            </div>
+            <div class="track-photo-body">
+              <h3 class="track-photo-title">Growth &amp; SaaS</h3>
+              <p class="track-photo-desc">Launch B2B micro-SaaS, distribution engines, analytics &amp; retention tools ready for your first 100 users.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3.5: PAST PHOTOS (CURVED LENS CAROUSEL) ==================== -->
+    <section id="gallery" class="section gallery-section" tabindex="-1" data-theme="gold">
+      <div class="clc-root" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Past Editions photo carousel">
+        <div class="clc-glow" aria-hidden="true"></div>
+        <canvas class="clc-canvas" aria-hidden="true"></canvas>
+        <div class="clc-grain" aria-hidden="true"></div>
+
+        <div class="clc-top">
+          <h2 class="clc-heading">Past Editions</h2>
+          <span>Scroll or drag</span>
+        </div>
+
+        <div class="clc-ctl">
+          <span class="clc-count">01 <i>/ 08</i></span>
+          <span class="clc-bar" aria-hidden="true"><span></span></span>
+          <div class="clc-btns">
+            <button type="button" class="clc-btn" data-clc-prev aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+            <button type="button" class="clc-btn" data-clc-next aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: TIMELINE ==================== -->
+    <section id="timeline" class="section timeline-section" tabindex="-1" data-theme="burgundy">
+      <div class="container">
+        <div class="timeline-header">
+          <h2 class="timeline-title">Edition 2 Roadmap</h2>
+          <p class="timeline-subtitle">
+            7,000+ expected builders across 25+ campuses. Top 5 teams per college advance to the 36-hour Grand Finale at VIT Chennai.
+          </p>
+        </div>
+
+        <ol class="timeline-list">
+          <li class="timeline-row">
+            <div class="tl-num">25+</div>
+            <div class="tl-info">
+              <h3>Campus Rounds (1 Dec 2026 – 30 Jan 2027)</h3>
+              <p>Partner student clubs host local rounds across 25+ Indian campuses—selecting the top 5 teams per college.</p>
+            </div>
+            <div class="tl-visual" data-dots="150" aria-hidden="true"></div>
+          </li>
+
+          <li class="timeline-row">
+            <div class="tl-num">125</div>
+            <div class="tl-info">
+              <h3>Grand Finale Kickoff (Feb 2027)</h3>
+              <p>125 finalist teams converge at VIT Chennai in the first week of February 2027 for two intense days.</p>
+            </div>
+            <div class="tl-visual" data-dots="50" aria-hidden="true"></div>
+          </li>
+
+          <li class="timeline-row">
+            <div class="tl-num">36h</div>
+            <div class="tl-info">
+              <h3>LaunchPad</h3>
+              <p>36 hours on the clock. Build a working digital-first startup and test its reach with real digital marketing.</p>
+            </div>
+            <div class="tl-visual" data-dots="50" aria-hidden="true"></div>
+          </li>
+
+          <li class="timeline-row">
+            <div class="tl-num">5</div>
+            <div class="tl-info">
+              <h3>Funding Arena</h3>
+              <p>Five clusters battle head-to-head—teams pitch peers and invest dummy capital on a live leaderboard.</p>
+            </div>
+            <div class="tl-visual" data-dots="5-clusters" aria-hidden="true"></div>
+          </li>
+
+          <li class="timeline-row timeline-row-final">
+            <div class="tl-num">1</div>
+            <div class="tl-info">
+              <h3>Grand Pitch</h3>
+              <p>One stage. Entrepreneurs, VCs, and industry leaders. Make every second count.</p>
+            </div>
+            <div class="tl-visual tl-finale">
+              <span class="finale-text">One remains.</span>
+              <span class="finale-orb" aria-hidden="true"></span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4.5: CAMPUS COLLABORATION ==================== -->
+    <section id="campus" class="section collab-section" tabindex="-1" data-theme="burgundy">
+      <div class="container collab-container">
+        <header class="collab-head collab-head-action">
+          <div>
+            <h2 class="collab-title">Bring Only Founders<br>to Your Campus</h2>
+          </div>
+          <div class="collab-right">
+            <p class="collab-sub">
+              Partner student clubs co-host a round on their own campus and send their top 5 teams to the 36-hour national
+              Grand Finale at VIT Chennai.
+            </p>
+            <a href="mailto:onlyfounders.vitcc@gmail.com?subject=Only%20Founders%20Edition%202%20Campus%20Co-Host%20Inquiry"
+              class="btn btn-cream-shadow">
+              Be a co-host &rarr;
+            </a>
+          </div>
+        </header>
+
+        <div class="collab-cards-grid">
+          <article class="collab-card collab-card-a">
+            <div class="collab-card-surface">
+              <div class="track-photo-top">
+                <span class="track-photo-pill">We Handle · MIC × YUVA</span>
+                <span class="track-photo-num" aria-hidden="true">01</span>
+              </div>
+              <div class="track-photo-body">
+                <h3>Platform, Finale &amp; Reach</h3>
+                <ul class="collab-list">
+                  <li>The 36-hour Grand Finale at VIT Chennai (Feb 2027)</li>
+                  <li>Unified organising &amp; live evaluation platform</li>
+                  <li>Only Founders format, judging criteria &amp; guidance</li>
+                  <li>Promotion on MIC, YUVA &amp; Only Founders channels</li>
+                  <li>Certificates of appreciation for every organiser</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="collab-card collab-card-b">
+            <div class="collab-card-surface">
+              <div class="track-photo-top">
+                <span class="track-photo-pill">Your Club Handles</span>
+                <span class="track-photo-num" aria-hidden="true">02</span>
+              </div>
+              <div class="track-photo-body">
+                <h3>Campus Round &amp; Top 5</h3>
+                <ul class="collab-list">
+                  <li>College permissions, faculty coordinator &amp; student lead</li>
+                  <li>The campus venue &amp; round date (1 Dec – 30 Jan)</li>
+                  <li>Optional custom problem statements &amp; local sponsors</li>
+                  <li>Selecting and advancing your top 5 teams to VIT Chennai</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="collab-feature-grid" aria-label="Unified organising platform features">
+          <div class="collab-feature-item"><span class="collab-feature-num">01</span><span>Shared Student Registrations</span></div>
+          <div class="collab-feature-item"><span class="collab-feature-num">02</span><span>Team &amp; Slot Scheduling</span></div>
+          <div class="collab-feature-item"><span class="collab-feature-num">03</span><span>Online Judge Evaluation</span></div>
+          <div class="collab-feature-item"><span class="collab-feature-num">04</span><span>Live Rankings Dashboard</span></div>
+          <div class="collab-feature-item"><span class="collab-feature-num">05</span><span>Real-Time Round Tracking</span></div>
+          <div class="collab-feature-item"><span class="collab-feature-num">06</span><span>Instant Participant Updates</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: SPONSORS & ORGANIZERS ==================== -->
+    <section id="sponsors" class="section sponsors-section" tabindex="-1" data-theme="gold">
+      <div class="organizers-upper">
+        <div class="container">
+          <h2 class="organizers-heading">Proud Organizers</h2>
+
+          <div class="organizers-grid">
+            <!-- Organizer 1: Microsoft Innovations Club -->
+            <article class="org-card org-card-mic">
+              <div class="org-surface">
+                <div class="org-top-logo">
+                  <img src="assets/logos/mic-logo.png" alt="Microsoft Innovations Club logo" loading="lazy">
+                </div>
+                <div class="org-content">
+                  <h3 class="org-name">Microsoft Innovations Club</h3>
+                  <p class="org-desc">Student-led tech community at VIT Chennai powered by Microsoft Learn Student Ambassadors—6+ years running, 60+ events, and 35,000+ students reached.</p>
+                  <span class="org-handle">@micvitcc · mic.vit.chennai@gmail.com</span>
+                </div>
+              </div>
+              <div class="org-notch">
+                <a class="org-arrow-btn" href="https://www.instagram.com/micvitcc/" target="_blank" rel="noopener noreferrer" aria-label="Follow Microsoft Innovations Club on Instagram">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Organizer 2: YUVA -->
+            <article class="org-card org-card-yuva">
+              <div class="org-surface">
+                <div class="org-top-logo">
+                  <img src="assets/logos/yuva-logo.png" alt="YUVA logo" loading="lazy">
+                </div>
+                <div class="org-content">
+                  <h3 class="org-name">YUVA</h3>
+                  <p class="org-desc">A student-led collective at VIT Chennai building innovation, leadership, and social responsibility—4+ years running, 60+ social initiatives, and 100+ activities.</p>
+                  <span class="org-handle">@yuvavitchennai</span>
+                </div>
+              </div>
+              <div class="org-notch">
+                <a class="org-arrow-btn" href="https://www.instagram.com/yuvavitchennai/" target="_blank" rel="noopener noreferrer" aria-label="Follow YUVA on Instagram">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- TiltStackScroll: We've Done This Before (4,600+ Participants) -->
+      <div class="tss-track" style="--tss-count: 4;" data-theme="burgundy">
+        <div class="tss-stage">
+          <header class="tss-head">
+            <div>
+              <p class="tss-eyebrow">Track Record · 4,600+ Participants</p>
+              <h2 class="tss-h">We’ve done this before</h2>
+            </div>
+            <div class="tss-count" aria-live="polite">
+              <span class="tss-cur">01</span>
+              <span class="tss-sep" aria-hidden="true">/</span>
+              <span>04</span>
+              <span class="tss-rail" aria-hidden="true"><i></i></span>
+            </div>
+          </header>
+
+          <div class="tss-deck">
+            <article class="tss-card" data-tss-idx="0">
+              <img class="tss-img" src="assets/edition1/ed1-finalists.jpg" alt="Only Founders Edition 1 finalists at VIT Chennai" loading="lazy" decoding="async" />
+              <div class="tss-scrim" aria-hidden="true"></div>
+              <span class="tss-num" aria-hidden="true">01</span>
+              <div class="tss-body">
+                <div class="tss-copy">
+                  <span class="tss-kicker">February 2025 · VIT Chennai</span>
+                  <h3 class="tss-title">Only Founders · Edition 1</h3>
+                  <p class="tss-desc">College rounds across 10+ colleges, nearly 300 builders per campus, culminating in 300 finalists at the VIT Chennai Grand Finale.</p>
+                  <div class="tss-tags">
+                    <span class="tss-tag"><i aria-hidden="true"></i>10+ Colleges</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>300 Finalists</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>Grand Finale</span>
+                  </div>
+                </div>
+                <div class="tss-aside">
+                  <div class="tss-price">3,000+</div>
+                  <div class="tss-note">Builders</div>
+                </div>
+              </div>
+              <div class="tss-shade" aria-hidden="true"></div>
+            </article>
+
+            <article class="tss-card" data-tss-idx="1">
+              <img class="tss-img" src="assets/edition1/mic-hackathrone.jpg" alt="Hackathrone at VIT Chennai" loading="lazy" decoding="async" />
+              <div class="tss-scrim" aria-hidden="true"></div>
+              <span class="tss-num" aria-hidden="true">02</span>
+              <div class="tss-body">
+                <div class="tss-copy">
+                  <span class="tss-kicker">September 2025 · MIC Flagship</span>
+                  <h3 class="tss-title">Hackathrone</h3>
+                  <p class="tss-desc">High-energy overnight build sprint at VIT Chennai testing rapid engineering, product design, and live stage demos.</p>
+                  <div class="tss-tags">
+                    <span class="tss-tag"><i aria-hidden="true"></i>Overnight Sprint</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>Live Demos</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>VIT Chennai</span>
+                  </div>
+                </div>
+                <div class="tss-aside">
+                  <div class="tss-price">550+</div>
+                  <div class="tss-note">Participants</div>
+                </div>
+              </div>
+              <div class="tss-shade" aria-hidden="true"></div>
+            </article>
+
+            <article class="tss-card" data-tss-idx="2">
+              <img class="tss-img" src="assets/edition1/mic-recursion.jpg" alt="Recursion hackathon builders" loading="lazy" decoding="async" />
+              <div class="tss-scrim" aria-hidden="true"></div>
+              <span class="tss-num" aria-hidden="true">03</span>
+              <div class="tss-body">
+                <div class="tss-copy">
+                  <span class="tss-kicker">September 2026 · Engineering</span>
+                  <h3 class="tss-title">Recursion</h3>
+                  <p class="tss-desc">680+ student builders shipping full-stack software and tackling real-world deployment challenges under tight deadlines.</p>
+                  <div class="tss-tags">
+                    <span class="tss-tag"><i aria-hidden="true"></i>Full-Stack</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>Live Deployment</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>MIC Flagship</span>
+                  </div>
+                </div>
+                <div class="tss-aside">
+                  <div class="tss-price">680+</div>
+                  <div class="tss-note">Builders</div>
+                </div>
+              </div>
+              <div class="tss-shade" aria-hidden="true"></div>
+            </article>
+
+            <article class="tss-card" data-tss-idx="3">
+              <img class="tss-img" src="assets/edition1/mic-howhackers.jpg" alt="How Hackers Really Hack event" loading="lazy" decoding="async" />
+              <div class="tss-scrim" aria-hidden="true"></div>
+              <span class="tss-num" aria-hidden="true">04</span>
+              <div class="tss-body">
+                <div class="tss-copy">
+                  <span class="tss-kicker">September 2026 · Security</span>
+                  <h3 class="tss-title">How Hackers Really Hack</h3>
+                  <p class="tss-desc">450+ participants diving into hands-on cybersecurity, systems thinking, and live offensive-defensive problem solving.</p>
+                  <div class="tss-tags">
+                    <span class="tss-tag"><i aria-hidden="true"></i>Cybersecurity</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>Hands-On Labs</span>
+                    <span class="tss-tag"><i aria-hidden="true"></i>VIT Chennai</span>
+                  </div>
+                </div>
+                <div class="tss-aside">
+                  <div class="tss-price">450+</div>
+                  <div class="tss-note">Participants</div>
+                </div>
+              </div>
+              <div class="tss-shade" aria-hidden="true"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="partner-lower">
+        <div class="container partner-grid">
+          <h2 class="partner-title">Partner with<br>innovation</h2>
+          <div class="partner-copy">
+            <p>Edition 1 drew 3,000+ builders across 10+ colleges. Edition 2 scales to 25+ campuses and 7,000+ builders—put your brand in front of India’s sharpest student founders.</p>
+            <a href="partner/" class="btn btn-cream-shadow">
+              Explore sponsorship tiers &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- All 14 Past & Ecosystem Brands That Backed Us -->
+        <div class="container logo-cloud-wrap">
+          <p class="logo-cloud-eyebrow">Brands that have backed us (all 14 partners &amp; ecosystem)</p>
+          <div class="logo-cloud">
+            <div class="logo-cloud-line-top" aria-hidden="true"></div>
+
+            <div class="logo-card logo-card-1">
+              <img src="assets/logos/partner-01.png" alt="Royal Enfield" loading="lazy">
+              <svg class="logo-plus logo-plus-br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+
+            <div class="logo-card logo-card-2">
+              <img src="assets/logos/partner-02.png" alt="Devfolio" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-3">
+              <img src="assets/logos/partner-03.png" alt="Farmley" loading="lazy">
+              <svg class="logo-plus logo-plus-br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              <svg class="logo-plus logo-plus-bl logo-plus-desktop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+
+            <div class="logo-card logo-card-4">
+              <img src="assets/logos/partner-04.png" alt="Stitch" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-5">
+              <img src="assets/logos/partner-05.png" alt=".xyz" loading="lazy">
+              <svg class="logo-plus logo-plus-br logo-plus-mobile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+
+            <div class="logo-card logo-card-6">
+              <img src="assets/logos/partner-06.png" alt="Trainsec" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-7">
+              <img src="assets/logos/partner-07.png" alt="Skillmate" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-8">
+              <img src="assets/logos/partner-08.png" alt="Monolith Research and Training Labs" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-9">
+              <img src="assets/logos/partner-09.png" alt="iAgami" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-10">
+              <img src="assets/logos/partner-10.png" alt="Amazing Human Being" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-11">
+              <img src="assets/logos/partner-11.png" alt="AS" loading="lazy">
+            </div>
+
+            <div class="logo-card logo-card-12">
+              <span class="logo-wordmark">ElevenLabs</span>
+            </div>
+
+            <div class="logo-card logo-card-13 logo-card-wide">
+              <span class="logo-wordmark">CodeCrafters</span>
+            </div>
+
+            <div class="logo-card logo-card-14 logo-card-wide">
+              <span class="logo-wordmark">HackerRank</span>
+            </div>
+
+            <div class="logo-cloud-line-bottom" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: CONTACT / FOOTER ==================== -->
+    <footer id="contact" class="section contact-section" tabindex="-1" data-theme="burgundy">
+      <canvas id="glimmer-canvas" class="glimmer-canvas" aria-hidden="true"></canvas>
+      <div class="contact-scrim" aria-hidden="true"></div>
+
+      <div class="contact-container footer-hero-band">
+        <div class="footer-wordmark" aria-label="Only Founders">ONLY FOUNDERS</div>
+      </div>
+
+      <!-- Full-Width Bottom Frosted Glass Band over Flowers -->
+      <div class="footer-glass">
+        <div class="footer-glass-inner">
+          <!-- 4-Column Links Grid -->
+          <div class="footer-links-grid">
+            <div class="footer-col">
+              <h3>Navigate</h3>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#tracks">Tracks</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3>Event</h3>
+              <ul>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#sponsors">Organizers</a></li>
+                <li><button type="button" class="footer-link-btn" command="show-modal" commandfor="sponsor-dialog" data-open-dialog="sponsor-dialog">Sponsors</button></li>
+                <li><button type="button" class="footer-link-btn" command="show-modal" commandfor="register-dialog" data-open-dialog="register-dialog">Register</button></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3>Contacts</h3>
+              <ul>
+                <li><a href="tel:+919342797296">Rithika · +91 93427 97296</a></li>
+                <li><a href="tel:+916200772277">Samyak Srijan · +91 62007 72277</a></li>
+                <li><a href="tel:+918590939626">Kanishk · +91 85909 39626</a></li>
+                <li><a href="tel:+919597545936">Sudeep Makindar P · +91 95975 45936</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3>Social</h3>
+              <ul class="footer-social-list">
+                <li>
+                  <a href="https://www.instagram.com/micvitcc/" target="_blank" rel="noopener noreferrer" aria-label="MIC VIT Chennai on Instagram">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                    </svg>
+                    <span>MIC</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com/yuvavitchennai/" target="_blank" rel="noopener noreferrer" aria-label="YUVA VIT Chennai on Instagram">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                    </svg>
+                    <span>YUVA</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://unstop.com/" target="_blank" rel="noopener noreferrer" aria-label="Register on Unstop">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                    <span>Unstop</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:onlyfounders.vitcc@gmail.com" aria-label="Email Only Founders">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <span>Email</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bottom Bar -->
+          <div class="footer-bottom">
+            <p>© 2026 Only Founders · Edition 2. All rights reserved.</p>
+            <div class="footer-bottom-links">
+              <button type="button" class="footer-link-btn" command="show-modal" commandfor="register-dialog" data-open-dialog="register-dialog">Register on Unstop</button>
+              <a href="partner/" class="footer-link-btn">Partner With Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== REGISTRATION MODAL ==================== -->
+  <dialog id="register-dialog" class="of-dialog" aria-labelledby="register-dialog-title" closedby="any">
+    <div class="dialog-header">
+      <h1 id="register-dialog-title">Register for Only Founders</h1>
+      <button type="button" class="dialog-close" command="close" commandfor="register-dialog" data-close-dialog
+        aria-label="Close registration dialog">✕</button>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-lead">Edition 2 · Campus Rounds 1 Dec 2026 – 30 Jan 2027 · Grand Finale Feb 2027</p>
+      <ul class="dialog-highlights">
+        <li><strong>Format:</strong> 36-hour digital-first startup sprint at VIT Chennai — LaunchPad, Funding Arena &amp; Grand Pitch</li>
+        <li><strong>Scale:</strong> 25+ campuses · 7,000+ expected builders · Top 5 teams per college (125 finalist teams)</li>
+        <li><strong>Tracks:</strong> Digital Payments, AI &amp; Automation, Digital Media, Growth &amp; SaaS</li>
+      </ul>
+      <div class="dialog-actions">
+        <a href="https://unstop.com/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" autofocus>
+          Continue to Unstop
+        </a>
+        <form method="dialog">
+          <button type="submit" value="cancel" class="btn btn-outline-dark">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ==================== SPONSORSHIP MODAL ==================== -->
+  <dialog id="sponsor-dialog" class="of-dialog" aria-labelledby="sponsor-dialog-title" closedby="any">
+    <div class="dialog-header">
+      <h1 id="sponsor-dialog-title">Partner with Only Founders</h1>
+      <button type="button" class="dialog-close" command="close" commandfor="sponsor-dialog" data-close-dialog
+        aria-label="Close sponsorship dialog">✕</button>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-lead">Connect with 500+ builders, designers, and student founders at VIT Chennai.</p>
+      <p>Reach out to our sponsorship team directly to receive the partnership deck and discuss custom brand
+        activations, problem statements, or judging seats.</p>
+      <div class="sponsor-contact-box">
+        <div>
+          <span class="info-label">Email</span>
+          <a
+            href="mailto:onlyfounders.vitcc@gmail.com?subject=Only%20Founders%20Sponsorship%20Inquiry">onlyfounders.vitcc@gmail.com</a>
+        </div>
+        <div>
+          <span class="info-label">Phone</span>
+          <a href="tel:+919789032405">+91 97890 32405</a>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a href="mailto:onlyfounders.vitcc@gmail.com?subject=Only%20Founders%20Sponsorship%20Inquiry"
+          class="btn btn-gold" autofocus>
+          Email Sponsorship Team
+        </a>
+        <form method="dialog">
+          <button type="submit" value="cancel" class="btn btn-outline-dark">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="script.js?v=38"></script>
+</body>
+
+</html>
